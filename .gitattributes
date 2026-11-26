@@ -1,0 +1,9 @@
+# 统一按 LF 存储与检出，避免 Windows 上 core.autocrlf=true 造成整文件“假变更”
+* text=auto eol=lf
+
+*.py  text eol=lf
+*.md  text eol=lf
+*.txt text eol=lf
+
+*.png  binary
+*.xlsx binary
